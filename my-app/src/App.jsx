@@ -1,48 +1,52 @@
-import { useState } from 'react'
 import './App.css'
 
 import Anatomia from './components/basico/Anatomia'
 import BoasVinda from './components/basico/BoasVindas'
-import Contador from './components/padroesdeestado/Contador'
 
-import NomeDinamico from './components/padroesdeestado/NomeDinamico'
+import Calcular from './components/extras/Calcular'
 
 import AlterarNome from './components/padroesdeestado/AlterarNome'
+import Contador from './components/padroesdeestado/Contador'
+import Listas from './components/padroesdeestado/Listas'
+import NomeDinamico from './components/padroesdeestado/NomeDinamico'
+import Objetos from './components/padroesdeestado/Objetos'
 
-import Calcular from './components/Calcular'
+
 
 function App() {
 
   return (
     <>
       <div>
-
         <Anatomia />
-
         <BoasVinda />
-
-      </div>
-
-      <div>
-
-        <Contador />
-
-      </div>
-
-      <div>
-
-        <AlterarNome />
-
-      </div>
-
-      <div>
-
-        <NomeDinamico />
-
       </div>
 
       <div>
         <Calcular />
+      </div>
+
+      <div>
+        <div>
+          <AlterarNome />
+        </div>
+
+        <div>
+          <Contador />
+        </div>
+
+        <div>
+          <Listas />
+        </div>
+
+        <div>
+          <NomeDinamico />
+        </div>
+
+        <div>
+          <Objetos />
+        </div>
+
       </div>
 
     </>
